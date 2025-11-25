@@ -1,0 +1,22 @@
+# Environment Variables
+.env
+.venv
+env/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# System
+.DS_Store
+Thumbs.db
